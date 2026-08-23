@@ -473,6 +473,8 @@ def process_comps():
                     
                     # Check if the expected pattern exists
                     import re
+import utils.transport
+import utils.session
                     comp_pattern = r'(\d+)\.\s+Sold Land (?:Property|Space)'
                     matches = re.findall(comp_pattern, full_text)
                     logger.warning(f"Found {len(matches)} potential comp entries with pattern")
